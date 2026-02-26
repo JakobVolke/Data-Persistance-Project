@@ -13,6 +13,8 @@ public class MenuUIHandler : MonoBehaviour
 
     public void QuitGame()
     {
+        DataManager.instance.SaveHighscore();
+
 #if UNITY_EDITOR
         UnityEditor.EditorApplication.ExitPlaymode();
 #else
